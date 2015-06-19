@@ -4,4 +4,4 @@ CGMI is a multiprocess multithreaded software library that controls gstreamer pi
 
 We've attempted to write some introductory information about CGMI on this wiki, it is by no means complete, however it is a start.
 
- 
+[[CGMI Architecture]]
