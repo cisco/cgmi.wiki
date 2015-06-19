@@ -1,0 +1,1 @@
+A special note if compiling and running under the RDK emulator.  The video sink will not autoplug, it’s an issue with the plugin priorities in the RDK build.  To work around this issue there is a configure option of `–enable-rdk-emulator` which will hard code –video-sink=fbdevsink for the playbin pipeline.
