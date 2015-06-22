@@ -16,3 +16,10 @@ Some information Specific to [RDK](http://rdkcentral.com)
 [[The Cisco RDK playback solution]]
 
 [[Use in the RDK Emulator]]
+
+## MULTIMEDIA Videos
+[Introduction to CGMI, github wiki](http://youtu.be/tXSLAEEo5nk)
+
+[CGMI playing back DLNA content](http://youtu.be/QXnlCVx_Zgw)
+
+[CGMI playing back HLS content](http://youtu.be/NwxUt_FrolU)
