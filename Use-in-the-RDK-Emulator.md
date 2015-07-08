@@ -1,1 +1,3 @@
 A special note if compiling and running under the RDK emulator.  The video sink will not autoplug, it’s an issue with the plugin priorities in the RDK build.  To work around this issue there is a configure option of `–enable-rdk-emulator` which will hard code –video-sink=fbdevsink for the playbin pipeline.
+
+Another option that should be enabled (at least on PC / emulator playback) is to disable the hardware monitoring thread.  This can be done with the configure option `--enable-monitor-bypass`.  This will basically skip launching the thread that monitors for discontinuities.  
