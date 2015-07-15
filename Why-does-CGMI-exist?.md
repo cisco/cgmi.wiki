@@ -16,7 +16,7 @@ CGMI was developed for the RDK platform, specifically when RDK 1.3 was released.
 
 ## Elementary GStreamer manipulation code
 * The code that controls the gstreamer components and links them is very introductory.  
-* The gstreamer community has tools such as get-parse-launch that handle all the signaling of adding pads.
+* The gstreamer community has tools such as gst_parse_launch that handle all the signalling of adding pads.
 * Autoplugging is possible and should be used however it is not used at all and all pipelines and bins are manually put together.
 * This is fine on handling 1 or 2 different containers or sources, however as your support for different media increase this becomes very limiting (IE adding HLS with vermatrix and or regular AES decryption).
 #
